@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Space Explorer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="space">
+
+        <!-- STARS -->
+
+        <div class="stars"></div>
+
+        <!-- INFO PANEL -->
+
+        <div class="info-panel" id="infoPanel">
+
+            <h2 id="planetName">
+                Solar System
+            </h2>
+
+            <p id="planetDescription">
+
+                Click any planet to explore
+                information about it.
+
+            </p>
+
+        </div>
+
+        <!-- SUN -->
+
+        <div class="sun"></div>
+
+        <!-- MERCURY -->
+
+        <div class="orbit mercury-orbit">
+
+            <img src="images/mercury.png"
+
+                 class="planet mercury"
+
+                 data-name="Mercury"
+
+                 data-description="Mercury is the closest planet to the Sun and the smallest planet in our solar system.">
+
+        </div>
+
+        <!-- VENUS -->
+
+        <div class="orbit venus-orbit">
+
+            <img src="images/venus.png"
+
+                 class="planet venus"
+
+                 data-name="Venus"
+
+                 data-description="Venus is the hottest planet in our solar system because of its thick atmosphere filled with carbon dioxide.">
+
+        </div>
+
+        <!-- EARTH -->
+
+        <div class="orbit earth-orbit">
+
+            <img src="images/earth.png"
+
+                 class="planet earth"
+
+                 data-name="Earth"
+
+                 data-description="Earth is the only known planet that supports life and contains liquid water on its surface.">
+
+        </div>
+
+        <!-- MARS -->
+
+        <div class="orbit mars-orbit">
+
+            <img src="images/mars.png"
+
+                 class="planet mars"
+
+                 data-name="Mars"
+
+                 data-description="Mars is called the Red Planet because of the iron oxide dust covering its surface.">
+
+        </div>
+
+        <!-- JUPITER -->
+
+        <div class="orbit jupiter-orbit">
+
+            <img src="images/jupiter.png"
+
+                 class="planet jupiter"
+
+                 data-name="Jupiter"
+
+                 data-description="Jupiter is the largest planet in the solar system and has a giant storm called the Great Red Spot.">
+
+        </div>
+
+        <!-- SATURN -->
+
+        <div class="orbit saturn-orbit">
+
+            <img src="images/saturn.png"
+
+                 class="planet saturn"
+
+                 data-name="Saturn"
+
+                 data-description="Saturn is famous for its beautiful rings made of ice and rock particles.">
+
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

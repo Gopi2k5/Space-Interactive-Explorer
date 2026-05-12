@@ -1,0 +1,426 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    overflow:hidden;
+    background:black;
+    font-family:Arial, sans-serif;
+}
+
+/* SPACE */
+
+.space{
+    position:relative;
+
+    width:100vw;
+    height:100vh;
+
+    background:
+    url('images/space-bg.jpg');
+
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    overflow:hidden;
+}
+
+/* STARS */
+
+.stars{
+    position:absolute;
+
+    width:100%;
+    height:100%;
+
+    background-image:
+    radial-gradient(white 1px, transparent 1px);
+
+    background-size:60px 60px;
+
+    opacity:0.4;
+
+    animation:
+    twinkle 6s infinite alternate;
+}
+
+@keyframes twinkle{
+
+    from{
+        opacity:0.2;
+    }
+
+    to{
+        opacity:0.7;
+    }
+
+}
+
+/* INFO PANEL */
+
+.info-panel{
+
+    position:absolute;
+
+    top:25px;
+    left:50%;
+
+    transform:translateX(-50%);
+
+    width:420px;
+
+    min-height:120px;
+
+    padding:20px;
+
+    background:
+    rgba(5,10,25,0.85);
+
+    border:
+    1px solid rgba(0,217,255,0.4);
+
+    border-radius:20px;
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:
+    0 0 25px rgba(0,217,255,0.3);
+
+    color:white;
+
+    z-index:9999;
+
+    transition:0.4s;
+}
+
+/* INFO PANEL TITLE */
+
+.info-panel h2{
+
+    color:#00d9ff;
+
+    margin-bottom:10px;
+
+    text-align:center;
+
+    font-size:28px;
+}
+
+/* INFO PANEL TEXT */
+
+.info-panel p{
+
+    line-height:1.7;
+
+    color:#dddddd;
+
+    font-size:16px;
+
+    text-align:center;
+}
+
+/* SUN */
+
+.sun{
+    position:absolute;
+
+    width:140px;
+    height:140px;
+
+    background:
+    radial-gradient(circle,
+    #ffd000,
+    #ff9900,
+    #ff5500);
+
+    border-radius:50%;
+
+    top:50%;
+    left:50%;
+
+    transform:translate(-50%,-50%);
+
+    box-shadow:
+    0 0 50px #ffae00,
+    0 0 100px #ff8800,
+    0 0 160px #ff5500;
+
+    z-index:10;
+
+    animation:
+    sunGlow 4s infinite alternate;
+}
+
+@keyframes sunGlow{
+
+    from{
+        transform:
+        translate(-50%,-50%)
+        scale(1);
+    }
+
+    to{
+        transform:
+        translate(-50%,-50%)
+        scale(1.05);
+    }
+
+}
+
+/* ORBITS */
+
+.orbit{
+    position:absolute;
+
+    top:50%;
+    left:50%;
+
+    border:
+    1px solid rgba(255,255,255,0.08);
+
+    border-radius:50%;
+
+    transform:
+    translate(-50%,-50%);
+
+    pointer-events:none;
+}
+
+/* PLANETS */
+
+.planet{
+    position:absolute;
+
+    top:50%;
+    left:-20px;
+
+    transform:
+    translateY(-50%);
+
+    cursor:pointer;
+
+    pointer-events:auto;
+
+    z-index:100;
+
+    transition:0.4s;
+
+    filter:
+    drop-shadow(0 0 10px white);
+
+    animation:
+    planetSpin 10s linear infinite;
+}
+
+/* PLANET HOVER */
+
+.planet:hover{
+
+    transform:
+    translateY(-50%)
+    scale(1.15);
+
+    filter:
+    drop-shadow(0 0 20px white);
+}
+
+/* PLANET SELF ROTATION */
+
+@keyframes planetSpin{
+
+    from{
+        transform:
+        translateY(-50%)
+        rotate(0deg);
+    }
+
+    to{
+        transform:
+        translateY(-50%)
+        rotate(360deg);
+    }
+
+}
+
+/* MERCURY */
+
+.mercury-orbit{
+    width:220px;
+    height:220px;
+
+    animation:
+    rotate 8s linear infinite;
+}
+
+.mercury{
+    width:30px;
+    animation-duration:4s;
+}
+
+/* VENUS */
+
+.venus-orbit{
+    width:320px;
+    height:320px;
+
+    animation:
+    rotate 12s linear infinite;
+}
+
+.venus{
+    width:45px;
+    animation-duration:6s;
+}
+
+/* EARTH */
+
+.earth-orbit{
+    width:450px;
+    height:450px;
+
+    animation:
+    rotate 16s linear infinite;
+}
+
+.earth{
+    width:50px;
+    animation-duration:8s;
+}
+
+/* MARS */
+
+.mars-orbit{
+    width:580px;
+    height:580px;
+
+    animation:
+    rotate 20s linear infinite;
+}
+
+.mars{
+    width:40px;
+    animation-duration:10s;
+}
+
+/* JUPITER */
+
+.jupiter-orbit{
+    width:760px;
+    height:760px;
+
+    animation:
+    rotate 28s linear infinite;
+}
+
+.jupiter{
+    width:90px;
+    animation-duration:14s;
+}
+
+/* SATURN */
+
+.saturn-orbit{
+    width:950px;
+    height:950px;
+
+    animation:
+    rotate 36s linear infinite;
+}
+
+.saturn{
+    width:100px;
+    animation-duration:16s;
+}
+
+/* ORBIT ROTATION */
+
+@keyframes rotate{
+
+    from{
+        transform:
+        translate(-50%,-50%)
+        rotate(0deg);
+    }
+
+    to{
+        transform:
+        translate(-50%,-50%)
+        rotate(360deg);
+    }
+
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .info-panel{
+
+        width:90%;
+
+        top:15px;
+    }
+
+    .sun{
+        width:80px;
+        height:80px;
+    }
+
+    .mercury-orbit{
+        width:120px;
+        height:120px;
+    }
+
+    .venus-orbit{
+        width:180px;
+        height:180px;
+    }
+
+    .earth-orbit{
+        width:250px;
+        height:250px;
+    }
+
+    .mars-orbit{
+        width:320px;
+        height:320px;
+    }
+
+    .jupiter-orbit{
+        width:420px;
+        height:420px;
+    }
+
+    .saturn-orbit{
+        width:520px;
+        height:520px;
+    }
+
+    .mercury{
+        width:20px;
+    }
+
+    .venus{
+        width:30px;
+    }
+
+    .earth{
+        width:35px;
+    }
+
+    .mars{
+        width:28px;
+    }
+
+    .jupiter{
+        width:60px;
+    }
+
+    .saturn{
+        width:70px;
+    }
+
+}
